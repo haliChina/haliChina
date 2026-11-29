@@ -2,7 +2,12 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="UserHali — security-aware software across Android, web, APIs, and reverse engineering">
 </p>
 
-### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" height="30px" alt=""> Hello, I'm Hali
+<h2 align="center"><img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyYm92aDlqbG83ejh3dGxmamx6dWcxdzQyOHBxaHk4bDZodms1d3prYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iXbnkZTxCo4t8l8mxK/giphy.gif" width="30px" height="30px" alt=""> Hello, I'm Hali</h2>
+
+<p align="center">
+  I build security-aware web systems and local-first browser tools.<br>
+  <em>Understand the mechanism → locate the trust boundary → state the limits.</em>
+</p>
 
 <p align="center">
   <a href="https://userhali.com"><strong>Website</strong></a> ·
@@ -10,18 +15,18 @@
   <a href="mailto:admin@userhali.com">Email</a>
 </p>
 
-I build security-aware web systems and local-first browser tools. Same sequence every time: understand the mechanism → locate the trust boundary → state the limits.
-
 [![-----------------------------------------------------](./assets/readme/rainbow.png)](#work)
 
 ## Work
 
-- **[2fa](https://github.com/haliChina/2fa)** — browser-local TOTP
-- **[MCC2T](https://github.com/haliChina/MCC2T)** — Microsoft cookie → Minecraft token chain
-- **[Image-Obfuscation](https://github.com/haliChina/Image-Obfuscation)** — reversible pixel permutation
-- **[VibeChat](https://github.com/haliChina/VibeChat)** — local `llama.cpp` or remote OpenAI-compatible chat
-- **[tinylink-nextjs](https://github.com/haliChina/tinylink-nextjs)** — short links + analytics
-- **[AboutHali](https://github.com/haliChina/AboutHali)** — WebGL homepage for [userhali.com](https://userhali.com)
+| Project | What it is |
+|---|---|
+| [**2fa**](https://github.com/haliChina/2fa) | Browser-local TOTP |
+| [**MCC2T**](https://github.com/haliChina/MCC2T) | Microsoft cookie → Minecraft token chain |
+| [**Image-Obfuscation**](https://github.com/haliChina/Image-Obfuscation) | Reversible pixel permutation |
+| [**VibeChat**](https://github.com/haliChina/VibeChat) | Local `llama.cpp` or remote OpenAI-compatible chat |
+| [**tinylink-nextjs**](https://github.com/haliChina/tinylink-nextjs) | Short links + analytics |
+| [**AboutHali**](https://github.com/haliChina/AboutHali) | WebGL homepage for [userhali.com](https://userhali.com) |
 
 [![-----------------------------------------------------](./assets/readme/rainbow.png)](#stats)
 
