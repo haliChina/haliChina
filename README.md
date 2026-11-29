@@ -5,13 +5,13 @@
 <h2 align="center"><img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyYm92aDlqbG83ejh3dGxmamx6dWcxdzQyOHBxaHk4bDZodms1d3prYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iXbnkZTxCo4t8l8mxK/giphy.gif" width="30px" height="30px" alt=""> Hello, I'm Hali</h2>
 
 <p align="center">
-  I build security-aware web systems and local-first browser tools.<br>
-  <em>Understand the mechanism → locate the trust boundary → state the limits.</em>
+  I build desktop agents, Android apps, and browser tools<br>
+  <em>mostly local-first, mostly for my own use</em>
 </p>
 
 <p align="center">
   <a href="https://userhali.com"><strong>Website</strong></a> ·
-  <a href="https://status.userhali.com">Status</a> ·
+  <a href="https://userhali.shop">Shop</a> ·
   <a href="mailto:admin@userhali.com">Email</a>
 </p>
 
