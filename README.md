@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="UserHali — security-aware software across Android, web, APIs, and reverse engineering">
+  <img src="./assets/readme/hero.svg" width="1200" height="300" alt="UserHali — security-aware software across Android, web, APIs, and reverse engineering">
 </p>
 
 <h2 align="center"><img src="https://media1.giphy.com/media/v1.Y2lkPTZjMDliOTUyYm92aDlqbG83ejh3dGxmamx6dWcxdzQyOHBxaHk4bDZodms1d3prYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/iXbnkZTxCo4t8l8mxK/giphy.gif" width="30px" height="30px" alt=""> Hello, I'm Hali</h2>
@@ -33,8 +33,8 @@
 ## Stats
 
 <p align="center">
-  <img src="./assets/readme/gh-stats.svg" alt="Hali's GitHub Stats">
-  <img src="./assets/readme/gh-langs.svg" alt="Hali's Top Languages">
+  <img src="./assets/readme/gh-stats.svg" width="495" height="195" alt="Hali's GitHub Stats">
+  <img src="./assets/readme/gh-langs.svg" width="300" height="165" alt="Hali's Top Languages">
 </p>
 
 <!--
